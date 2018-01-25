@@ -20,25 +20,43 @@ Approximate total cost from Sick = 1900,- Euro excluding VAT
 
 ### Elfa distrelec
 
-[DIN Rail](https://www.elfadistrelec.no/en/top-hat-rail-pierced-250-35-mm-1207639-phoenix-contact-1207639) 2pcs - Standardized rail for mounting of industrial components
-[Terminal block double heigth](https://www.elfadistrelec.no/en/terminal-block-blue-mm-weidmueller-a2t-bl-1547620000/p/30092697) 30pcs - For robust and clean connections on DIN rail
-[Terminal block end plate](https://www.elfadistrelec.no/en/end-plate-88-43-mm-blue-weidmueller-aep-2t-bl-1547700000/p/30092794) 1pcs - For capping the last terminal block in the row
-[Terminal block PE](https://www.elfadistrelec.no/en/terminal-block-green-yellow-mm-weidmueller-a2t-pe-1547680000/p/30092700) 2pcs - for protective earth connections
-[Relay module](https://www.elfadistrelec.no/en/relay-module-weidmueller-trz-24vdc-1co/p/30094808) 8pcs - For controlling 24v signal to ShopBot contactors, e-stop input, alarm clear, spindle fan
-[End bracket](https://www.elfadistrelec.no/en/end-bracket-56-47-mm-beige-1061200000-weidmueller-wew-35/p/14828737) 4pcs - For securing components from shifting sideways on DIN rail
-[Circuit Breaker 6 A 2 B](https://www.elfadistrelec.no/en/circuit-breaker-schneider-electric-a9f06206/p/11085993) 1pcs - For protecting the safety hardware from over-current
-[Wire 0.75 mm² blue](https://www.elfadistrelec.no/my-account/order-history/order-details/1002072700?no-cache=true) - 1pcs - For wiring all 24V connections *(remember to crimp both ends of each wire)*
-[Wire 1.5 mm² black](https://www.elfadistrelec.no/en/tri-rated-wire-50-mm-black-copper-bare-pvc-rnd-cable-rnd-475-00535/p/30098290) 1pcs - For wiring 220V to the fuse and 24V power supply *(remember to crimp both ends of each wire)*
-[Cross connector 48.7 x 48.7 mm](https://www.elfadistrelec.no/en/cross-connector-48-48-mm-orange-series-weidmueller-zqv-5n-10-1527690000/p/30092858) 2pcs - For elegant and clear jumping off connections between terminal block *(for instance to spread 24v and 0v to multiple devices)*
+* [DIN Rail](https://www.elfadistrelec.no/en/top-hat-rail-pierced-250-35-mm-1207639-phoenix-contact-1207639) 2pcs - Standardized rail for mounting of industrial components
+* [Terminal block double heigth](https://www.elfadistrelec.no/en/terminal-block-blue-mm-weidmueller-a2t-bl-1547620000/p/30092697) 30pcs - For robust and clean connections on DIN rail
+* [Terminal block end plate](https://www.elfadistrelec.no/en/end-plate-88-43-mm-blue-weidmueller-aep-2t-bl-1547700000/p/30092794) 1pcs - For capping the last terminal block in the row
+* [Terminal block PE](https://www.elfadistrelec.no/en/terminal-block-green-yellow-mm-weidmueller-a2t-pe-1547680000/p/30092700) 2pcs - for protective earth connections
+* [Relay module](https://www.elfadistrelec.no/en/relay-module-weidmueller-trz-24vdc-1co/p/30094808) 8pcs - For controlling 24v signal to ShopBot contactors, e-stop input, alarm clear, spindle fan
+* [End bracket](https://www.elfadistrelec.no/en/end-bracket-56-47-mm-beige-1061200000-weidmueller-wew-35/p/14828737) 4pcs - For securing components from shifting sideways on DIN rail
+* [Circuit Breaker 6 A 2 B](https://www.elfadistrelec.no/en/circuit-breaker-schneider-electric-a9f06206/p/11085993) 1pcs - For protecting the safety hardware from over-current
+* [Wire 0.75 mm² blue](https://www.elfadistrelec.no/my-account/order-history/order-details/1002072700?no-cache=true) - 1pcs - For wiring all 24V connections *(remember to crimp both ends of each wire)*
+* [Wire 1.5 mm² black](https://www.elfadistrelec.no/en/tri-rated-wire-50-mm-black-copper-bare-pvc-rnd-cable-rnd-475-00535/p/30098290) 1pcs - For wiring 220V to the fuse and 24V power supply *(remember to crimp both ends of each wire)*
+* [Cross connector 48.7 x 48.7 mm](https://www.elfadistrelec.no/en/cross-connector-48-48-mm-orange-series-weidmueller-zqv-5n-10-1527690000/p/30092858) 2pcs - For elegant and clear jumping off connections between terminal block *(for instance to spread 24v and 0v to multiple devices)*
+
+Approximate total cost from Elfa distralec = 300,- Euro excluding VAT
 
 ### Elfa distrelec - recommended tools
 
-[Crimp set](https://www.elfadistrelec.no/en/crimp-set-weidmueller-902878/p/18048067?no-cache=true) 1pcs - Crimping wires is important for safe and robust wiring
-[Crimping pliers](https://www.elfadistrelec.no/en/crimping-pliers-for-end-sleeves-ferrules-hex-crimping-of-wire-end-ferrules-404-08-10-mm-knipex-97-53-14-sb/p/18054635) 1pcs
+* [Crimp set](https://www.elfadistrelec.no/en/crimp-set-weidmueller-902878/p/18048067?no-cache=true) 1pcs - Crimping wires is important for safe and robust wiring
+* [Crimping pliers](https://www.elfadistrelec.no/en/crimping-pliers-for-end-sleeves-ferrules-hex-crimping-of-wire-end-ferrules-404-08-10-mm-knipex-97-53-14-sb/p/18054635) 1pcs
+
+Approximate total cost crimping package = 450,- Euro excluding VAT
 
 ### Misc electronics
 
 * Inductive proximity/limit switch *(High end version can be bought from ShopBot tools or cheap version from Aliexpress)*
 
+### Misc hardware
+
+* M5 screw and nuts - For mounting bracket for Z axis limit switch, probing plate, and DIN rails to alu backplate.
+* Wire and pulley - for floating the safety window
+* Counterweight - to help the safety window float
+* Rollers - For easy loading and loading of sheets
+
 ### Misc materials
 
+* 10mm aluminium stock - For milling Z axis bit probe plate, Z axis limit switch , backplate for DIN rails in electronics cabinet
+* 5-8mm polycabronate or PMMA for safet window *(we reccomend three layers with air inbetween)*
+* OSB, plywood or other construction material of choice to build the actual front wall and room around the ShopBot
+* Door and hinges *(the door gives easy access to the machine room for screwing hold down screws, vacuum cleaning etc.)*
+
+### Approximate total cost hardware and materials
++-3000,- Euro excluding VAT
