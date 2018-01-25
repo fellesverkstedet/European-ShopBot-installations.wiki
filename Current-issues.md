@@ -1,0 +1,1 @@
+On the [Issue page](https://github.com/fellesverkstedet/European-ShopBot-installations/issues) you can find an overview of current challenges and how you can help solve them. Please don't be shy about reporting potential improvements and any bugs you discover.
