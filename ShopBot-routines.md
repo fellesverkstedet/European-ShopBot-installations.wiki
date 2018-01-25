@@ -1,0 +1,3 @@
+We have created a ShopBot routine that executes the autohoming and probes the milling bit. This routine is automatically started when you statert a job, thanks to a custom Post-Processor.
+
+In case people are using CAM software without a Post Processor that initiates the autohome, we have also made a routine that to start this routine and ask for material thickness. This routine will execute the autohoming routine and the ask you to input the material thickness. After this you can load a shopbot or gcode file from any compatible CAM software.
