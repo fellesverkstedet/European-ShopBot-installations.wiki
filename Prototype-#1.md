@@ -1,0 +1,1 @@
+Autumn 2017 Fellesverkstedet developed and installed a first prototype. 
